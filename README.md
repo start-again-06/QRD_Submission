@@ -2,7 +2,7 @@ Submitted at Conference on Quant, Risk and Data (IIT Bombay)
 
 # Volatility and Value-at-Risk Forecasting for the Indian Equity Market
 
-Replication code for *One-Day-Ahead Volatility and Value-at-Risk Forecasting in the Indian Equity Market: Evidence from Implied, Range-Based and Machine Learning Approaches*.
+Code for *One-Day-Ahead Volatility and Value-at-Risk Forecasting in the Indian Equity Market: Evidence from Implied, Range-Based and Machine Learning Approaches*.
 
 ## Overview
 
