@@ -49,9 +49,7 @@ Running the three scripts regenerates the figures and the numbers in `results.js
 
 ## Citation
 
-APA (7th edition):
-
-Mahapatra, A. (2027). *One-day-ahead volatility and value-at-risk forecasting in the Indian equity market: Evidence from implied, range-based and machine learning approaches* [Manuscript submitted for publication]. QRD Conference.
+Mahapatra, A. (2027). *One-day-ahead volatility and value-at-risk forecasting in the Indian equity market: Evidence from implied, range-based and machine learning approaches*, QRD Conference, IIT Bombay.
 
 BibTeX:
 
