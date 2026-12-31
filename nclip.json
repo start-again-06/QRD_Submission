@@ -1,0 +1,20 @@
+{
+ "0": {
+  "EWMA": 0,
+  "GARCH": 0,
+  "GJR-GARCH": 0,
+  "HAR": 0,
+  "HAR-L": 4,
+  "HAR-X": 4,
+  "RF-X": 0
+ },
+ "1": {
+  "EWMA": 0,
+  "GARCH": 0,
+  "GJR-GARCH": 0,
+  "HAR": 0,
+  "HAR-L": 4,
+  "HAR-X": 4,
+  "RF-X": 0
+ }
+}
