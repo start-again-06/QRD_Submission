@@ -61,5 +61,3 @@ BibTeX:
   year   = {2027}
 }
 ```
-
-Update both entries once the paper is accepted and published.
